@@ -2,26 +2,122 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* Atelier Premium — paleta clara (vitrine pública) */
+    --background: 38 33% 97%;          /* #FAFAF7 off-white quente */
+    --foreground: 28 17% 10%;          /* #1F1B16 carvão quente */
+
+    --card: 0 0% 100%;
+    --card-foreground: 28 17% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 28 17% 10%;
+
+    --primary: 28 30% 60%;             /* #B89878 champanhe/dourado-rosé */
+    --primary-foreground: 38 33% 97%;
+
+    --secondary: 38 30% 91%;           /* #EFEAE2 stone */
+    --secondary-foreground: 28 17% 15%;
+
+    --muted: 38 30% 93%;
+    --muted-foreground: 28 10% 38%;
+
+    --accent: 7 41% 64%;               /* #C8847B rosé empoeirado */
+    --accent-foreground: 38 33% 97%;
+
+    --success: 99 13% 50%;             /* #7A8F6F sage green */
+    --success-foreground: 38 33% 97%;
+
+    --destructive: 2 41% 52%;          /* #B85451 terracota suave */
+    --destructive-foreground: 38 33% 97%;
+
+    --border: 36 30% 85%;              /* #E4DDD0 */
+    --input: 36 30% 85%;
+    --ring: 28 30% 60%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Dark mode (admin) — preserva tons quentes em escuridão */
+    --background: 28 17% 8%;
+    --foreground: 38 33% 95%;
+
+    --card: 28 17% 11%;
+    --card-foreground: 38 33% 95%;
+
+    --popover: 28 17% 11%;
+    --popover-foreground: 38 33% 95%;
+
+    --primary: 28 35% 65%;
+    --primary-foreground: 28 17% 10%;
+
+    --secondary: 28 12% 18%;
+    --secondary-foreground: 38 33% 95%;
+
+    --muted: 28 12% 16%;
+    --muted-foreground: 38 15% 65%;
+
+    --accent: 7 41% 64%;
+    --accent-foreground: 28 17% 10%;
+
+    --success: 99 18% 55%;
+    --success-foreground: 28 17% 10%;
+
+    --destructive: 2 45% 55%;
+    --destructive-foreground: 38 33% 95%;
+
+    --border: 28 12% 20%;
+    --input: 28 12% 20%;
+    --ring: 28 35% 65%;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: 'rlig' 1, 'calt' 1, 'ss01' 1;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tight;
+    font-weight: 600;
+  }
+  h4, h5, h6 {
+    @apply font-display;
+    font-weight: 500;
+  }
+  ::selection {
+    background: hsl(var(--primary) / 0.2);
+    color: hsl(var(--foreground));
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
+
+/* Scrollbar sutil — combina com paleta */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 6px;
+  border: 2px solid hsl(var(--muted));
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
 }
