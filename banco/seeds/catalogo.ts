@@ -70,7 +70,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: true,
     status: 'disponivel',
     qtd: 3,
-    foto: 'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1597460927195-a6c823cc0d0e?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Conjunto Rosé Soft',
@@ -94,7 +94,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: false,
     status: 'disponivel',
     qtd: 4,
-    foto: 'https://images.unsplash.com/photo-1483721310020-03333e577078?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1617383619394-7538367ccdfc?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Short Saia Active',
@@ -106,7 +106,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: false,
     status: 'em_demonstracao',
     qtd: 1,
-    foto: 'https://images.unsplash.com/photo-1626954079979-ec4f7b05e032?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1597460761698-96b956db397f?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Jaqueta Corta-Vento Leve',
@@ -118,7 +118,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: true,
     status: 'disponivel',
     qtd: 2,
-    foto: 'https://images.unsplash.com/photo-1522163182402-834f871fd851?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1551489186-cf8726f514f8?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Top com Bojo Removível',
@@ -130,7 +130,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: false,
     status: 'disponivel',
     qtd: 3,
-    foto: 'https://images.unsplash.com/photo-1487260211189-670c54da558d?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1597460761656-a385a8fa6b70?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Calça Flare Studio',
@@ -142,7 +142,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: false,
     status: 'disponivel',
     qtd: 4,
-    foto: 'https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1597586309263-2b6668e87303?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Macacão Body Active',
@@ -154,7 +154,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: false,
     status: 'disponivel',
     qtd: 1,
-    foto: 'https://images.unsplash.com/photo-1591348278863-a8fb3887e2aa?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1706029831374-e236f69cbe8b?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Cropped Manga Longa',
@@ -178,7 +178,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: false,
     status: 'disponivel',
     qtd: 6,
-    foto: 'https://images.unsplash.com/photo-1623450369473-cc6e21d2cf30?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/flagged/photo-1595559786009-a696d446ad4a?w=800&q=80&auto=format&fit=crop',
   },
   {
     nome: 'Blusa Térmica Soft',
@@ -190,7 +190,7 @@ const PECAS: PecaSeed[] = [
     emDestaque: false,
     status: 'disponivel',
     qtd: 2,
-    foto: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80&auto=format&fit=crop',
+    foto: 'https://images.unsplash.com/photo-1612312404483-b0696579540d?w=800&q=80&auto=format&fit=crop',
   },
 ]
 
